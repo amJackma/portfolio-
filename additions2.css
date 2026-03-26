@@ -1,0 +1,252 @@
+
+/* ═══════════════════════════════════════
+   LANDING SCENE — Simplified Hero (Updated)
+   - Centered, no border/box, smaller font
+═══════════════════════════════════════ */
+.landing-scene {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 5% 120px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    animation: fadeSlideUp 1s ease both;
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.lc-designation {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--neon-blue);
+    opacity: 0.8;
+}
+
+/* Reduced size of name */
+.lc-name {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -2px;
+    color: white;
+}
+
+.lc-tagline {
+    font-size: 1rem;
+    color: var(--text-muted);
+    letter-spacing: 2px;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.lc-contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.contact-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 30px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-family: 'JetBrains Mono', monospace;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-chip:hover {
+    border-color: var(--neon-blue);
+    color: var(--neon-blue);
+    background: rgba(0,240,255,0.05);
+    box-shadow: 0 0 12px rgba(0,240,255,0.15);
+}
+
+.chip-icon { font-style: normal; font-size: 1rem; }
+
+.hero-role-strip {
+    margin-top: 3rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    position: relative;
+    z-index: 2;
+    animation: fadeSlideUp 1s ease 0.4s both;
+}
+
+.hero-role-strip .role-prefix { color: var(--neon-blue); }
+.hero-role-strip .role-cycler {
+    color: var(--neon-blue);
+    font-weight: 700;
+    transition: opacity 0.4s ease;
+}
+.hero-role-strip .role-cursor {
+    color: var(--neon-blue);
+    animation: blink 1s step-end infinite;
+}
+
+/* ═══════════════════════════════════════
+   SUMMARY / ABOUT ME SCENE (Updated)
+   - Smaller font, different style, 3 lines visible
+═══════════════════════════════════════ */
+.summary-scene { padding: 80px 5%; position: relative; }
+.summary-header { margin-bottom: 3rem; }
+
+.summary-hero-img {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 4rem;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    height: 280px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.summary-hero-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5) saturate(0.8) hue-rotate(180deg);
+}
+
+.img-fade-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 40%, var(--bg-dark));
+    z-index: 1;
+}
+
+.summary-reveal-block {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    /* Tighter mask to show fewer lines at once ~3 lines */
+    mask-image: linear-gradient(to bottom, transparent 0%, black 35%, black 65%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 35%, black 65%, transparent 100%);
+    padding: 10px 0;
+}
+
+/* Updated to smaller font and different family config */
+.reveal-line {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-muted);
+    margin-bottom: 3.5rem; /* more spacing between them to isolate */
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+    padding: 0 10px;
+    text-align: center;
+}
+
+.reveal-line.visible { opacity: 1; transform: translateY(0); }
+.reveal-line .hl {
+    color: var(--neon-blue);
+    font-weight: 600;
+    background: rgba(0,240,255,0.07);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.reveal-line strong { color: white; }
+
+/* ═══════════════════════════════════════
+   AI SYSTEMS GRID (Advanced)
+═══════════════════════════════════════ */
+.ai-banner-img {
+    width: 100%;
+    max-width: 1100px;
+    margin: 2rem auto 4rem;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    height: 320px;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.ai-banner-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.4) saturate(1.2) hue-rotate(195deg);
+}
+
+.ai-systems-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.ai-sys-card {
+    padding: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.ai-sys-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(0,240,255,0.35);
+    box-shadow: 0 20px 40px rgba(0,240,255,0.1), 0 0 20px rgba(176,38,255,0.08);
+}
+
+.ai-sys-img { width: 100%; height: 160px; overflow: hidden; }
+
+.ai-sys-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(80%) brightness(0.5) hue-rotate(175deg);
+    transition: all 0.5s ease;
+}
+
+.ai-sys-card:hover .ai-sys-img img {
+    filter: grayscale(0%) brightness(0.85) saturate(1.2);
+    transform: scale(1.06);
+}
+
+.ai-sys-icon { font-size: 2rem; margin: 20px 24px 0; }
+.ai-sys-card h3 { color: white; font-size: 1.15rem; margin: 10px 24px 8px; }
+.ai-sys-card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; margin: 0 24px 16px; flex-grow: 1; }
+
+.ai-sys-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 16px 24px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.ai-sys-tags span {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: rgba(0,240,255,0.06);
+    border: 1px solid rgba(0,240,255,0.2);
+    color: var(--neon-blue);
+    font-family: 'JetBrains Mono', monospace;
+}
