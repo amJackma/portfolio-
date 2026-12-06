@@ -3,12 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tushar Shedmake - AI/ML Engineer Portfolio</title>
-    <meta name="description" content="Portfolio of Tushar Shedmake, AI/ML Engineer building scalable AI systems and intelligent solutions.">
-    <link rel="stylesheet" href="styles.css">
+    <title>Tushar Shedmake – AI/ML Engineer | LLMs, RAG &amp; MLOps</title>
+    <meta name="description" content="Tushar Shedmake is an AI/ML Engineer with 4+ years building LLM, RAG and MLOps systems in production. See projects, experience and résumé.">
+    <meta name="author" content="Tushar Shedmake">
+    <meta name="theme-color" content="#050508">
+    <link rel="canonical" href="https://tusharshedmake.in/">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <!-- Link previews (WhatsApp, LinkedIn, X, Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tusharshedmake.in/">
+    <meta property="og:title" content="Tushar Shedmake – AI/ML Engineer">
+    <meta property="og:description" content="LLMs · RAG Systems · MLOps · Scalable AI. Projects, experience and résumé.">
+    <meta property="og:image" content="https://tusharshedmake.in/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Tushar Shedmake – AI/ML Engineer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tushar Shedmake – AI/ML Engineer">
+    <meta name="twitter:description" content="LLMs · RAG Systems · MLOps · Scalable AI.">
+    <meta name="twitter:image" content="https://tusharshedmake.in/og-image.png">
+
+    <!-- Structured data so Google understands who this page is about -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Tushar Shedmake",
+        "url": "https://tusharshedmake.in/",
+        "jobTitle": "AI/ML Engineer",
+        "email": "mailto:tusharshedmake23@gmail.com",
+        "knowsAbout": ["Machine Learning", "Large Language Models", "Retrieval Augmented Generation", "MLOps", "NLP", "Computer Vision"],
+        "alumniOf": "Nagpur University",
+        "sameAs": [
+            "https://github.com/amJackma",
+            "https://www.linkedin.com/in/tushar-shedmake-102093231/"
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Hide hero until Motion animates it in (falls back to visible after 3s) -->
+    <script>
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches || /[?&]motion/.test(location.search)) {
+            document.documentElement.classList.add('motion-pending');
+            setTimeout(function () { document.documentElement.classList.remove('motion-pending'); }, 3000);
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <div class="glow-orb orb-1"></div>
     <div class="glow-orb orb-2"></div>
     <div class="glow-orb orb-3"></div>
@@ -31,10 +82,10 @@
                     <a href="mailto:tusharshedmake23@gmail.com" class="contact-chip">
                         <span class="chip-icon">✉</span> tusharshedmake23@gmail.com
                     </a>
-                    <a href="https://github.com/amJackma" target="_blank" class="contact-chip">
+                    <a href="https://github.com/amJackma" target="_blank" rel="noopener noreferrer" class="contact-chip">
                         <span class="chip-icon">⌥</span> github.com/amJackma
                     </a>
-                    <a href="https://linkedin.com/in/" target="_blank" class="contact-chip">
+                    <a href="https://www.linkedin.com/in/tushar-shedmake-102093231/" target="_blank" rel="noopener noreferrer" class="contact-chip">
                         <span class="chip-icon">in</span> LinkedIn
                     </a>
                 </div>
@@ -65,7 +116,7 @@
 
             <!-- AI realistic banner image -->
             <div class="summary-hero-img">
-                <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&q=80&w=1400" alt="AI Visualization">
+                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&q=80&w=1400" alt="AI Visualization">
                 <div class="img-fade-overlay"></div>
             </div>
 
@@ -143,88 +194,88 @@
                         <div class="card-glow"></div>
                         <div class="project-image-container">
                             <div class="image-overlay"></div>
-                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=600" alt="Medical AI">
+                            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=600" alt="Medical AI">
                         </div>
                         <div class="project-tech">Python • LangChain • Generative AI</div>
                         <h3 class="project-title">Enterprise Medical RAG System</h3>
                         <p class="project-desc">Advanced Retrieval-Augmented Generation pipeline tailored for enterprise medical document comprehension and complex data extraction.</p>
-                        <a href="https://github.com/amJackma/enterprise-medical-rag" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/enterprise-medical-rag" target="_blank" rel="noopener noreferrer" class="explore-btn">View on GitHub</a>
                     </div>
 
                     <div class="project-card glass-panel interactive-card">
                         <div class="card-glow"></div>
                         <div class="project-image-container">
                             <div class="image-overlay"></div>
-                            <img src="https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=600" alt="Voice AI">
+                            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=600" alt="Voice AI">
                         </div>
                         <div class="project-tech">JavaScript • NLP • Voice</div>
                         <h3 class="project-title">AI Voice Interview Agent</h3>
                         <p class="project-desc">Interactive voice-based interview preparation model leveraging real-time speech and NLP for conversational feedback.</p>
-                        <a href="https://github.com/amJackma/voice-agent" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/voice-agent" target="_blank" rel="noopener noreferrer" class="explore-btn">View on GitHub</a>
                     </div>
 
                     <div class="project-card glass-panel interactive-card">
                         <div class="card-glow"></div>
                         <div class="project-image-container">
                             <div class="image-overlay"></div>
-                            <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&q=80&w=600" alt="Water Data">
+                            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&q=80&w=600" alt="Water Data">
                         </div>
                         <div class="project-tech">Python • Machine Learning</div>
                         <h3 class="project-title">AI Water Quality Assessment</h3>
                         <p class="project-desc">Data-driven predictive system constructed for monitoring and evaluating water quality metrics across India.</p>
-                        <a href="https://github.com/amJackma/ai_water_quality_india" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/ai_water_quality_india" target="_blank" rel="noopener noreferrer" class="explore-btn">View on GitHub</a>
                     </div>
 
                     <div class="project-card glass-panel interactive-card">
                         <div class="card-glow"></div>
                         <div class="project-image-container">
                             <div class="image-overlay"></div>
-                            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=600" alt="Aviation AI">
+                            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=600" alt="Aviation AI">
                         </div>
                         <div class="project-tech">Python • Time-Series</div>
                         <h3 class="project-title">Flight Delay Prediction System</h3>
                         <p class="project-desc">Scalable machine learning pipeline forecasting flight delays to optimize scheduling and predict operational logistics.</p>
-                        <a href="https://github.com/amJackma/Flight-Delay-Prediction-System" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/Flight-Delay-Prediction-System" target="_blank" rel="noopener noreferrer" class="explore-btn">View on GitHub</a>
                     </div>
 
                     <!-- Clones for seamless loop -->
-                    <div class="project-card glass-panel interactive-card">
+                    <div class="project-card glass-panel interactive-card" aria-hidden="true">
                         <div class="card-glow"></div>
-                        <div class="project-image-container"><div class="image-overlay"></div><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=600" alt="Medical AI"></div>
+                        <div class="project-image-container"><div class="image-overlay"></div><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=600" alt="Medical AI"></div>
                         <div class="project-tech">Python • LangChain • Generative AI</div>
                         <h3 class="project-title">Enterprise Medical RAG System</h3>
                         <p class="project-desc">Advanced Retrieval-Augmented Generation pipeline tailored for enterprise medical document comprehension and complex data extraction.</p>
-                        <a href="https://github.com/amJackma/enterprise-medical-rag" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/enterprise-medical-rag" target="_blank" rel="noopener noreferrer" class="explore-btn" tabindex="-1">View on GitHub</a>
                     </div>
-                    <div class="project-card glass-panel interactive-card">
+                    <div class="project-card glass-panel interactive-card" aria-hidden="true">
                         <div class="card-glow"></div>
-                        <div class="project-image-container"><div class="image-overlay"></div><img src="https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=600" alt="Voice AI"></div>
+                        <div class="project-image-container"><div class="image-overlay"></div><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=600" alt="Voice AI"></div>
                         <div class="project-tech">JavaScript • NLP • Voice</div>
                         <h3 class="project-title">AI Voice Interview Agent</h3>
                         <p class="project-desc">Interactive voice-based interview preparation model leveraging real-time speech and NLP for conversational feedback.</p>
-                        <a href="https://github.com/amJackma/voice-agent" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/voice-agent" target="_blank" rel="noopener noreferrer" class="explore-btn" tabindex="-1">View on GitHub</a>
                     </div>
-                    <div class="project-card glass-panel interactive-card">
+                    <div class="project-card glass-panel interactive-card" aria-hidden="true">
                         <div class="card-glow"></div>
-                        <div class="project-image-container"><div class="image-overlay"></div><img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&q=80&w=600" alt="Water Data"></div>
+                        <div class="project-image-container"><div class="image-overlay"></div><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&q=80&w=600" alt="Water Data"></div>
                         <div class="project-tech">Python • Machine Learning</div>
                         <h3 class="project-title">AI Water Quality Assessment</h3>
                         <p class="project-desc">Data-driven predictive system constructed for monitoring and evaluating water quality metrics across India.</p>
-                        <a href="https://github.com/amJackma/ai_water_quality_india" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/ai_water_quality_india" target="_blank" rel="noopener noreferrer" class="explore-btn" tabindex="-1">View on GitHub</a>
                     </div>
-                    <div class="project-card glass-panel interactive-card">
+                    <div class="project-card glass-panel interactive-card" aria-hidden="true">
                         <div class="card-glow"></div>
-                        <div class="project-image-container"><div class="image-overlay"></div><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=600" alt="Aviation AI"></div>
+                        <div class="project-image-container"><div class="image-overlay"></div><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=600" alt="Aviation AI"></div>
                         <div class="project-tech">Python • Time-Series</div>
                         <h3 class="project-title">Flight Delay Prediction System</h3>
                         <p class="project-desc">Scalable machine learning pipeline forecasting flight delays to optimize scheduling and predict operational logistics.</p>
-                        <a href="https://github.com/amJackma/Flight-Delay-Prediction-System" target="_blank" class="explore-btn">View on GitHub</a>
+                        <a href="https://github.com/amJackma/Flight-Delay-Prediction-System" target="_blank" rel="noopener noreferrer" class="explore-btn" tabindex="-1">View on GitHub</a>
                     </div>
                 </div>
             </div>
 
             <div class="repo-link-container">
-                <a href="https://github.com/amJackma?tab=repositories" target="_blank" class="view-all-repos">Initialising remote fetch: View all prototypes on GitHub...</a>
+                <a href="https://github.com/amJackma?tab=repositories" target="_blank" rel="noopener noreferrer" class="view-all-repos">View all projects on GitHub →</a>
             </div>
         </section>
 
@@ -241,14 +292,14 @@
 
             <!-- Full-width AI banner -->
             <div class="ai-banner-img">
-                <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=1400" alt="AI Neural Network">
+                <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=1400" alt="AI Neural Network">
                 <div class="img-fade-overlay"></div>
             </div>
 
             <div class="ai-systems-grid">
                 <div class="ai-sys-card glass-panel">
                     <div class="ai-sys-img">
-                        <img src="https://images.unsplash.com/photo-1655720845135-0b5e70dc87ef?auto=format&fit=crop&q=80&w=500" alt="Generative AI">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=500" alt="Generative AI">
                     </div>
                     <div class="ai-sys-icon">🧠</div>
                     <h3>Generative AI Architectures</h3>
@@ -260,7 +311,7 @@
 
                 <div class="ai-sys-card glass-panel">
                     <div class="ai-sys-img">
-                        <img src="https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?auto=format&fit=crop&q=80&w=500" alt="NLP Pipeline">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1614741118887-7a4ee193a5fa?auto=format&fit=crop&q=80&w=500" alt="NLP Pipeline">
                     </div>
                     <div class="ai-sys-icon">💬</div>
                     <h3>NLP &amp; RAG Pipelines</h3>
@@ -272,7 +323,7 @@
 
                 <div class="ai-sys-card glass-panel">
                     <div class="ai-sys-img">
-                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=500" alt="MLOps Infrastructure">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=500" alt="MLOps Infrastructure">
                     </div>
                     <div class="ai-sys-icon">⚙️</div>
                     <h3>Scalable MLOps Infrastructure</h3>
@@ -284,7 +335,7 @@
 
                 <div class="ai-sys-card glass-panel">
                     <div class="ai-sys-img">
-                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=500" alt="Computer Vision">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=500" alt="Computer Vision">
                     </div>
                     <div class="ai-sys-icon">👁️</div>
                     <h3>Computer Vision Systems</h3>
@@ -296,7 +347,7 @@
 
                 <div class="ai-sys-card glass-panel">
                     <div class="ai-sys-img">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=500" alt="Time Series">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=500" alt="Time Series">
                     </div>
                     <div class="ai-sys-icon">📈</div>
                     <h3>Predictive &amp; Time-Series ML</h3>
@@ -308,7 +359,7 @@
 
                 <div class="ai-sys-card glass-panel">
                     <div class="ai-sys-img">
-                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=500" alt="AI Deployment">
+                        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=500" alt="AI Deployment">
                     </div>
                     <div class="ai-sys-icon">🚀</div>
                     <h3>Real-time AI Deployment</h3>
@@ -326,7 +377,7 @@
         ══════════════════════════════ -->
         <section class="scene experience-scene" id="experience">
             <div class="section-header">
-                <h2 class="neon-text">Execution Log / About Me</h2>
+                <h2 class="neon-text">Execution Log / Experience</h2>
                 <div class="header-line"></div>
                 <p class="section-subtitle">4+ years tracing the lifecycle of models from theory to robust production.</p>
             </div>
@@ -366,7 +417,7 @@
             </div>
 
             <div class="resume-download-wrapper">
-                <a href="Tushar_shedmake-AI-ML Engineer 11.pdf" download class="btn-glow primary resume-btn">
+                <a href="Tushar_Shedmake_Resume.pdf" download class="btn-glow primary resume-btn">
                     <span class="btn-text">Download Full Resume (PDF)</span>
                 </a>
             </div>
@@ -382,10 +433,10 @@
                 <p class="contact-sub">System status: <span class="status-online">Available for deployment</span></p>
 
                 <div class="action-buttons">
-                    <a href="https://linkedin.com/in/" target="_blank" class="btn-glow primary">
+                    <a href="https://www.linkedin.com/in/tushar-shedmake-102093231/" target="_blank" rel="noopener noreferrer" class="btn-glow primary">
                         <span class="btn-text">LinkedIn</span>
                     </a>
-                    <a href="https://github.com/amJackma" target="_blank" class="btn-glow secondary">
+                    <a href="https://github.com/amJackma" target="_blank" rel="noopener noreferrer" class="btn-glow secondary">
                         <span class="btn-text">GitHub</span>
                     </a>
                     <a href="mailto:tusharshedmake23@gmail.com" class="btn-glow secondary">
@@ -397,6 +448,10 @@
 
     </main>
 
-    <script src="script.js"></script>
+    <footer class="site-footer">
+        <p>© <span id="year">2026</span> Tushar Shedmake · <a href="mailto:tusharshedmake23@gmail.com">tusharshedmake23@gmail.com</a></p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
 </body>
 </html>
